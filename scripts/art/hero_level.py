@@ -80,7 +80,7 @@ def hero_level():
     <linearGradient id="portal" x1="0" y1="0" x2="0" y2="1">
       <stop stop-color="#fff9d9"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#ff8a4c"/>
     </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="116" y1="0" x2="494" y2="0">
       <stop stop-color="#5eead4"/><stop offset=".7" stop-color="#5eead4"/><stop offset=".72" stop-color="#ffd166"/><stop offset="1" stop-color="#ff8a5c"/>
     </linearGradient>
     <filter id="noise-soft" x="0" y="0" width="100%" height="100%">
@@ -241,9 +241,9 @@ def hero_level():
     rp.append(rect(84, 424, 440, 138, rx=24, fill="#07182e", stroke="#8fb7ff", sw=2, opacity=0.86))
     rp.append(T(112, 464, "PLAYER METRICS", size=19, weight=700, fill="#9fc3ff", family=FONT_LATIN, ls=3))
     rp.append(T(498, 464, "以角色实测为准", size=18, weight=500, fill="#a8c8df", anchor="end", opacity=0.72))
-    rp.append(line(116, 508, 494, 508, stroke="url(#rule)", sw=14))
+    rp.append(rect(116, 501, 378, 14, rx=7, fill="url(#rule)"))
     for xx in [116, 180, 244, 308, 372, 436, 494]:
-        rp.append(line(xx, 836, xx, 856, stroke="#06182e", sw=2.5, opacity=0.7))
+        rp.append(line(xx, 500, xx, 520, stroke="#06182e", sw=2.5, opacity=0.7))
     rp.append(T(116, 544, "0", size=17, weight=500, fill="#9fb9d6", family=FONT_LATIN))
     rp.append(T(352, 544, "0.7× 必经", size=18, weight=600, fill="#7ff3e2", anchor="middle"))
     rp.append(T(494, 544, "0.95× 极限", size=17, weight=600, fill="#ffd166", anchor="end"))

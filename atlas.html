@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Game Interaction Atlas 知识库：10 个知识层、12 个设计模式、8 个团队案例与 21 份原始资料。一次打开一张卡片，读判断、例子、反例与验证方式。">
+  <meta name="theme-color" content="#090a0e">
+  <meta property="og:title" content="知识库 · Game Interaction Atlas">
+  <meta property="og:description" content="10 个知识层、12 个设计模式、8 个团队案例与 21 份原始资料。">
+  <title>知识库 · Game Interaction Atlas</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script defer src="assets/data.js"></script>
+  <script defer src="assets/gallery-data.js"></script>
+  <script defer src="assets/atlas.js"></script>
+</head>
+<body data-page="atlas">
+  <a class="skip" href="#main">跳到正文</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header is-solid" data-header>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="Game Interaction Atlas 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-word"><span class="brand-long">Game Interaction Atlas</span><span class="brand-short">Atlas</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="gallery.html">图鉴</a>
+        <a href="atlas.html" aria-current="page">知识库</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <a class="nav-ext" href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer" aria-label="GitHub 源码"><span>GitHub</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage atlas-main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Library · 知识库</p>
+        <h1>把一次交互，<br><span class="hl-grad">拆成可查阅的条目。</span></h1>
+        <p class="lead" style="margin-top:18px">10 个知识层、12 个设计模式、8 个团队案例与 21 份原始资料。选一个标签，打开一张卡片慢慢读。</p>
+      </div>
+    </section>
+
+    <div class="atlas-tabs-wrap">
+      <div class="container atlas-tabs-row">
+        <div class="seg" role="tablist" aria-label="知识库分类" id="atlas-tabs">
+          <button class="seg-btn" type="button" role="tab" id="tab-layers" aria-controls="panel-layers" aria-selected="true" data-tab="layers">知识层<small>10</small></button>
+          <button class="seg-btn" type="button" role="tab" id="tab-patterns" aria-controls="panel-patterns" aria-selected="false" tabindex="-1" data-tab="patterns">设计模式<small>12</small></button>
+          <button class="seg-btn" type="button" role="tab" id="tab-cases" aria-controls="panel-cases" aria-selected="false" tabindex="-1" data-tab="cases">团队案例<small>8</small></button>
+          <button class="seg-btn" type="button" role="tab" id="tab-sources" aria-controls="panel-sources" aria-selected="false" tabindex="-1" data-tab="sources">原始资料<small>21</small></button>
+        </div>
+        <span class="seg-count" id="atlas-count" role="status"></span>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="lib-panel" id="panel-layers" role="tabpanel" aria-labelledby="tab-layers" tabindex="0">
+        <div class="lib-panel-head"><span id="layers-summary">10 个知识层 · 点击任意卡片查看完整条目</span><span>从意图到验证</span></div>
+        <div class="lib-grid" id="layers-grid"></div>
+      </section>
+      <section class="lib-panel" id="panel-patterns" role="tabpanel" aria-labelledby="tab-patterns" tabindex="0" hidden>
+        <div class="lib-panel-head"><span id="patterns-summary">12 个设计模式 · 适用条件与误用边界</span><span>从问题出发推导</span></div>
+        <div class="lib-grid pattern-grid-lib" id="patterns-grid"></div>
+      </section>
+      <section class="lib-panel" id="panel-cases" role="tabpanel" aria-labelledby="tab-cases" tabindex="0" hidden>
+        <div class="lib-panel-head"><span id="cases-summary">8 个团队案例 · 事实、判断与证据边界</span><span>来自官方公开资料</span></div>
+        <div class="lib-grid" id="cases-grid"></div>
+      </section>
+      <section class="lib-panel" id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" tabindex="0" hidden>
+        <div class="lib-panel-head"><span id="sources-summary">21 份原始资料 · 点击打开原始出处</span><span>论文 · 规范 · 团队原文</span></div>
+        <div class="source-list" id="sources-list"></div>
+      </section>
+      <noscript><p class="no-script">请开启 JavaScript 以查阅知识库卡片；也可以直接阅读仓库中的结构化数据与原始资料。</p></noscript>
+    </div>
+
+    <dialog class="item-dialog" id="item-dialog" aria-labelledby="item-title">
+      <div class="item-shell">
+        <button class="dialog-close" type="button" data-item-close aria-label="关闭条目"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="item-media">
+          <img id="item-image" src="" alt="">
+          <p class="item-media-cap" id="item-media-cap"></p>
+        </div>
+        <div class="item-content" id="item-content"></div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Game Interaction Atlas 首页">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-word">Game Interaction Atlas</span>
+          </a>
+          <p>用一屏一件事的方式，从玩家意图到系统回执，看懂游戏交互设计。</p>
+          <span class="footer-copy">© 2026 Game Interaction Atlas · 游戏交互设计知识库</span>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>浏览</h2>
+            <ul>
+              <li><a href="index.html">首页</a></li>
+              <li><a href="gallery.html">视觉图鉴</a></li>
+              <li><a href="atlas.html">知识库</a></li>
+              <li><a href="about.html">关于本站</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>知识</h2>
+            <ul>
+              <li><a href="atlas.html#layers">十个知识层</a></li>
+              <li><a href="atlas.html#patterns">设计模式</a></li>
+              <li><a href="atlas.html#cases">团队案例</a></li>
+              <li><a href="atlas.html#sources">原始资料</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>项目</h2>
+            <ul>
+              <li><a href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a></li>
+              <li><a href="https://github.com/linjunwu985-alt/game-interaction-atlas/blob/main/QA.md" target="_blank" rel="noopener noreferrer">调研与验收 ↗</a></li>
+              <li><a href="about.html#credits">图片与许可</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>图片来自 <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> 与 <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>，为氛围与概念示意，不是官方游戏截图。</span>
+        <span>图片与许可详见 <a href="about.html#credits">关于页</a>。</span>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">ATLAS<span>.</span></div>
+    </div>
+  </footer>
+</body>
+</html>

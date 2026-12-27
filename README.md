@@ -1,42 +1,43 @@
-<p align="center">
-  <a href="https://linjunwu985-alt.github.io/game-interaction-atlas/">
-    <img src="online.svg" alt="在线访问网站" height="56">
-  </a>
-</p>
+# Game Interaction Atlas · 游戏交互设计图鉴
 
-# 游戏交互设计知识库 / Game Interaction Atlas
+一屏一件事的游戏交互设计视觉网站。参考 [linjun-blog](https://wulinjun007.github.io/linjun-blog/) 的深色钴蓝编辑风格：大留白、克制排版、真实摄影，不用自绘插图。
 
-[打开游戏交互设计知识库](https://linjunwu985-alt.github.io/game-interaction-atlas/) · [V1 调研与验收](QA.md) · [V2 调研与验收](V2-QA.md)
+在线访问：<https://linjunwu985-alt.github.io/game-interaction-atlas/>
 
-从第一性原理拆解游戏交互：玩家感知世界、形成意图并采取行动，系统根据规则改变状态，玩家再根据反馈更新对世界的理解。框架建设、案例研究和设计验证共用这条回路。
+## 结构
 
-| 入口 | 内容 |
+| 页面 | 内容 |
 | --- | --- |
-| [知识框架](https://linjunwu985-alt.github.io/game-interaction-atlas/#/topics) | 10 个知识层，每条含判断、例子、反例、验证方式和原始资料 |
-| [设计模式](https://linjunwu985-alt.github.io/game-interaction-atlas/#/patterns) | 12 则模式，标明适用条件和误用边界 |
-| [游戏案例](https://linjunwu985-alt.github.io/game-interaction-atlas/#/cases) | 8 个有官方出处的游戏或设备案例，区分公开事实和可迁移假设 |
-| [资料与开源](https://linjunwu985-alt.github.io/game-interaction-atlas/#/sources) | 21 份原始资料、可复查的 GitHub 前 20 快照 |
-| [交互实验](https://linjunwu985-alt.github.io/game-interaction-atlas/#/lab) | 补给舱模拟：成功、条件不足、回执丢失及原请求核对 |
-| [评审清单](https://linjunwu985-alt.github.io/game-interaction-atlas/#/review) | 在当前浏览器保存勾选进度，导出 Markdown |
-| [补给舱评审](https://linjunwu985-alt.github.io/game-interaction-atlas/#/bench) | 证据、状态表、三个分支与草案导出 |
-| [工作流与设计参考](https://linjunwu985-alt.github.io/game-interaction-atlas/#/workflows) | 20 个机制图及设计规范前 50 |
+| `index.html` | 八屏首页：封面、七步回路、十个知识层、一个模式、图鉴入口、团队案例、补给舱实验、四个问题 |
+| `gallery.html` | 30 张精选高清图鉴，7 个主题筛选，可键盘操作的大图浏览 |
+| `atlas.html` | 知识库：10 个知识层、12 个设计模式、8 个团队案例、21 份原始资料；卡片弹层阅读，支持深链接 |
+| `about.html` | 方法说明、图片与许可清单、项目链接 |
 
-V2 的检索、运行记录和证据边界见 [V2-QA.md](V2-QA.md)。
+所有页面为静态 HTML / CSS / JS，不需要构建、后端或第三方追踪脚本；可直接双击 `index.html` 打开，也可由 GitHub Pages 从 `main` 分支根目录发布。
 
-## 运行与维护
+## 目录
 
-- 直接以浏览器打开 `index.html`。网站不需要构建、运行时依赖、后端、登录或分析脚本。评审进度只尝试保存在当前浏览器；导出文件在本机生成。
-- 条目、出处、快照及相互引用集中在 [data.js](data.js)。站内链接采用 hash 路由，可以直接分享详情 URL。
-- GitHub Pages 从 `main` 分支根目录发布，`.nojekyll` 保留静态文件。无需自定义域名。
-- 首页手柄是生成的通用概念图，不代表特定品牌、游戏硬件或授权背书。图标使用 [Lucide](https://lucide.dev/)，许可声明在 [assets/LUCIDE-LICENSE](assets/LUCIDE-LICENSE)。第三方游戏、名称与资料归各自权利方所有。
+- `assets/styles.css`：全站设计系统与响应式样式
+- `assets/data.js`：知识层、模式、案例、资料（沿用原知识库的结构化内容）
+- `assets/gallery-data.js`：30 张图鉴的图片映射、分类、说明与许可信息
+- `assets/home.js` / `gallery.js` / `atlas.js` / `about.js`：页面交互
+- `assets/img/`：本地化的精选摄影图片（WebP / JPG）
+- `QA.md`、`V2-QA.md`：早期完整版知识库的调研与验收归档
 
-## 复跑验证
+## 图片与许可
+
+- 29 张图片来自 [Unsplash](https://unsplash.com)，遵循 [Unsplash License](https://unsplash.com/license)。
+- 1 张图片来自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xbox_Adaptive_Controller_V%26A.JPG)：Xbox Adaptive Controller V&A，作者 Geni，遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（已裁切缩放）。
+- 所有图片均为氛围与概念示意，不是任何游戏或厂商的官方画面；第三方游戏名称与资料归各自权利方所有。
+
+完整清单见 `about.html#credits`。
+
+## 本地验证
 
 ```sh
 npm ci
 npx playwright install chromium
 npm test
-ATLAS_URL=https://linjunwu985-alt.github.io/game-interaction-atlas/ npm test
 ```
 
-也可以通过 `CHROME_BIN` 指定本机 Chrome；Playwright 使用隔离的浏览器上下文。截图默认写到不提交的 `qa-output/`。
+测试会启动本地静态服务器，检查首页互动（回路、补给舱实验）、图鉴筛选与灯箱、知识库标签与弹层、响应式溢出及 axe 可访问性。

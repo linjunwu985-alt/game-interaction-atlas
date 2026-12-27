@@ -1,12 +1,17 @@
 {
   "name": "game-interaction-atlas",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "private": true,
+  "type": "module",
+  "description": "Game Interaction Atlas · 游戏交互技能图鉴：七门手艺，每页一个重点的视觉图解网站。",
   "scripts": {
-    "test": "node tests/qa.cjs"
+    "build": "node src/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "art": "python3 scripts/art/build_art.py",
+    "og": "node scripts/make-og.mjs",
+    "test": "node --test tests/*.test.mjs"
   },
-  "devDependencies": {
-    "@axe-core/playwright": "4.14.1",
-    "playwright": "1.66.0"
+  "engines": {
+    "node": ">=22"
   }
 }

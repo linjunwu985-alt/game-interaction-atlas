@@ -1,0 +1,43 @@
+# Game Interaction Atlas · 游戏交互 · 技能图鉴
+
+> 七门游戏设计手艺，七张原创主视觉，七套能带走的图解与清单。每页只讲一个重点，不把知识堆在一起。
+
+URL: https://linjunwu985-alt.github.io/game-interaction-atlas/
+Repo: https://github.com/linjunwu985-alt/game-interaction-atlas
+Updated: 2026-12-27
+
+## 页面
+
+- 首页：七种手艺的视觉索引。
+- 关于：图源、原创图解制作方式、边界限制与版权说明。
+- 旧版知识库：legacy/index.html（完整保留旧版结构）。
+
+## 七种手艺
+
+- 01 游戏系统设计（GAME DESIGNER）：先把「玩家在做什么决定」写清楚，再写规则。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/game-designer/
+  - 核心图解：一条规则，走完四站才算成立
+  - 清单：6 条；参考：MDA: A Formal Approach to Game Design and Game Research；The Door Problem；Accessible Player Experiences (APX)
+- 02 游戏界面与 UX（GAME UI/UX）：界面不是把信息摆满，而是让下一步永远看得见、按得到。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/game-ui-ux/
+  - 核心图解：同一套 HUD，穿过六道约束
+  - 清单：6 条；参考：Game UI Database；Interface In Game；Xbox Accessibility Guideline 112: UI navigation
+- 03 游戏手感与反馈（GAME FEEL）：一次操作有没有「打中」，往往在 100 毫秒内就已经决定了。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/game-feel/
+  - 核心图解：100 毫秒里，反馈这样叠出来
+  - 清单：6 条；参考：Juice it or lose it；The Art of Screenshake；Secrets of Game Feel and Juice
+- 04 关卡与空间设计（LEVEL DESIGN）：先让白盒好玩，再让美术好看。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/level-design/
+  - 核心图解：白盒先回答：到得了、走得顺、有起伏
+  - 清单：6 条；参考：The Level Design Book；Super Mario 3D World's 4 Step Level Design；The World Design of Hollow Knight · Boss Keys
+- 05 ACT 战斗设计（ACT COMBAT DESIGN）：让每一招都看得懂、接得住、记得住。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/act-combat-design/
+  - 核心图解：看得懂、接得住、记得住
+  - 清单：6 条；参考：Eight Hit Stop Techniques；How Cuphead's Bosses (Try to) Kill You；God of War Ragnarök · Accessibility
+- 06 对话与分支叙事（DIALOGUE SYSTEMS）：把对话当作一张可验证的图，而不是一叠台词。 https://linjunwu985-alt.github.io/game-interaction-atlas/skills/dialogue-systems/
+  - 核心图解：一张对话图，四种节点，三类检查
+  - 清单：6 条；参考：Ink；Yarn Spinner Documentation；Choice Poetics by Example
+- 07 快速原型与验证（PROTOTYPE FAST）：一小时内，只回答一个问题：它到底好不好玩？ https://linjunwu985-alt.github.io/game-interaction-atlas/skills/prototype-fast/
+  - 核心图解：一个小时，转完一圈原型飞轮
+  - 清单：6 条；参考：How to Prototype a Game in Under 7 Days；Fail Faster · A Mantra for Creative Thinkers；The Level Design Book · Blockout
+
+## 使用约定
+
+- 原创图解与文字为编辑整理，是思考框架，不是行业标准或实验结论。
+- 外部参考封面仅作导读引用，版权归原作者；请通过原站链接访问。
+- 站点无追踪、无外部字体请求；内容源见 src/data.mjs，图解生成脚本见 scripts/art/。

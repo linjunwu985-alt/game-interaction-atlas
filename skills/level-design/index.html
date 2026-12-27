@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-skill="level-design" data-root="../../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>关卡与空间设计 · 关卡与空间 · Game Interaction Atlas</title>
+  <meta name="description" content="先用无贴图几何体验证度量、关键路径与节奏：0.7 倍舒适跳距、可达性检查、教、练、变、考的节奏曲线与白盒工作流。">
+  <meta name="theme-color" content="#090a0e">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://linjunwu985-alt.github.io/game-interaction-atlas/skills/level-design/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="Game Interaction Atlas">
+  <meta property="og:title" content="关卡与空间设计 · 关卡与空间 · Game Interaction Atlas">
+  <meta property="og:description" content="先用无贴图几何体验证度量、关键路径与节奏：0.7 倍舒适跳距、可达性检查、教、练、变、考的节奏曲线与白盒工作流。">
+  <meta property="og:url" content="https://linjunwu985-alt.github.io/game-interaction-atlas/skills/level-design/">
+  <meta property="og:image" content="https://linjunwu985-alt.github.io/game-interaction-atlas/assets/img/og/level-design.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="关卡与空间设计 · 关卡与空间 · Game Interaction Atlas">
+  <meta name="twitter:description" content="先用无贴图几何体验证度量、关键路径与节奏：0.7 倍舒适跳距、可达性检查、教、练、变、考的节奏曲线与白盒工作流。">
+  <meta name="twitter:image" content="https://linjunwu985-alt.github.io/game-interaction-atlas/assets/img/og/level-design.jpg">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>(function(){try{var t=localStorage.getItem("gia-theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <script defer src="../../assets/js/hero.js"></script>
+  <script defer src="../../assets/js/search-index.js"></script>
+  <script defer src="../../assets/js/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"关卡与空间设计 · 关卡与空间","description":"先用无贴图几何体验证度量、关键路径与节奏：0.7 倍舒适跳距、可达性检查、教、练、变、考的节奏曲线与白盒工作流。","inLanguage":"zh-CN","educationalLevel":"intermediate","learningResourceType":"视觉图解与检查清单","url":"https://linjunwu985-alt.github.io/game-interaction-atlas/skills/level-design/","image":"https://linjunwu985-alt.github.io/game-interaction-atlas/assets/art/level-design-hero.svg","isPartOf":{"@type":"WebSite","name":"Game Interaction Atlas","url":"https://linjunwu985-alt.github.io/game-interaction-atlas/"},"author":{"@type":"Person","name":"linjunwu985-alt"}}</script>
+</head>
+<body class="page-skill">
+  
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header" id="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="../../index.html" aria-label="Game Interaction Atlas 首页">
+      <svg class="logo-mark" width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
+    <rect width="36" height="36" rx="10" fill="#2338c9"/>
+    <rect x="0.6" y="0.6" width="34.8" height="34.8" rx="9.4" fill="none" stroke="#8fb7ff" stroke-opacity=".5" stroke-width="1.2"/>
+    <circle cx="18" cy="42" r="25" fill="none" stroke="#8fd8ff" stroke-width="1.5" stroke-dasharray="1.5 4.2"/>
+    <path d="M4.5 24.5c4.5-3.6 9-5.4 13.5-5.4s9 1.8 13.5 5.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M18 7.2l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7L18 7.2Z" fill="#fff"/>
+  </svg>
+      <span class="brand__text"><span class="brand__name">GAME INTERACTION ATLAS</span><span class="brand__sub">游戏交互 · 技能图鉴</span></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../../index.html" class="site-nav__link">首页</a>
+      <a href="../../index.html#skills" class="site-nav__link is-active" aria-current="page">七种手艺</a>
+      <a href="../../about/index.html" class="site-nav__link">图源与方法</a>
+    </nav>
+    <div class="header-actions">
+      <button class="header-btn search-trigger" type="button" data-search-open aria-label="搜索图鉴（Command K）" title="搜索 ⌘K"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><kbd>⌘K</kbd></button>
+      <button class="header-btn theme-toggle" type="button" data-theme-toggle aria-label="切换浅色或深色主题" title="切换主题">
+        <span class="theme-toggle__sun"><svg class="icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"/></svg></span><span class="theme-toggle__moon"><svg class="icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z"/></svg></span>
+      </button>
+      <a class="header-btn header-github" href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer" aria-label="GitHub 源码" title="GitHub 源码"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg></a>
+      <button class="header-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开菜单"><span class="menu-toggle__bars"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobile-nav" hidden>
+    <div class="mobile-nav__inner">
+      <div class="mobile-nav__top">
+        <span class="kicker">MENU</span>
+        <span class="mobile-nav__hint">按右上角 × 关闭</span>
+      </div>
+      <nav class="mobile-nav__main" aria-label="移动端导航">
+        <a href="../../index.html">首页 <svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="../../index.html#skills">七种手艺 <svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="../../about/index.html">图源与方法 <svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="../../legacy/index.html">旧版知识库 <svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </nav>
+      <div class="mobile-nav__skills"><p class="kicker">七种手艺</p><a href="../../skills/game-designer/index.html"><span class="mobile-nav__num">01</span><span>游戏系统设计</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/game-ui-ux/index.html"><span class="mobile-nav__num">02</span><span>游戏界面与 UX</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/game-feel/index.html"><span class="mobile-nav__num">03</span><span>游戏手感与反馈</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/level-design/index.html"><span class="mobile-nav__num">04</span><span>关卡与空间设计</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/act-combat-design/index.html"><span class="mobile-nav__num">05</span><span>ACT 战斗设计</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/dialogue-systems/index.html"><span class="mobile-nav__num">06</span><span>对话与分支叙事</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a><a href="../../skills/prototype-fast/index.html"><span class="mobile-nav__num">07</span><span>快速原型与验证</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a></div>
+      <div class="mobile-nav__foot"><button class="btn btn--ghost btn--sm" type="button" data-search-open><svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> 搜索图鉴</button><a class="btn btn--ghost btn--sm" href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer"><svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg> GitHub</a></div>
+    </div>
+  </div>
+</div>
+  
+<main id="main" class="skill-page">
+  <section class="skill-hero" aria-labelledby="skill-title">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="当前位置"><a href="../../index.html">图鉴</a><svg class="icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><a href="../../index.html#skills">七种手艺</a><svg class="icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span aria-current="page">关卡与空间</span></nav>
+      <div class="skill-hero__grid">
+        <div class="skill-hero__copy">
+          <p class="skill-hero__kicker"><span class="skill-pill">SKILL 04</span><span class="dot-sep"></span><span>空间</span><span class="dot-sep"></span><span>约 5 分钟</span></p>
+          <h1 id="skill-title">关卡与空间设计</h1>
+          <p class="skill-hero__en">LEVEL DESIGN</p>
+          <p class="skill-hero__tagline">先让白盒好玩，再让美术好看。</p>
+          <p class="skill-hero__desc">用玩家度量决定每一段距离，用关键路径与节奏曲线组织空间。关卡不是布景，而是一串被设计过的体验：教、练、变、考。</p>
+          <blockquote class="skill-question"><span class="skill-question__label">这一页只回答</span><p>玩家到得了终点吗？一路上走得顺、有起伏吗？</p></blockquote>
+          <div class="skill-hero__actions">
+            <a class="btn btn--primary btn--lg" href="#plate"><span>先看核心图解</span><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="../../skills/act-combat-design/index.html"><span>下一种手艺</span><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="skill-hero__pager" aria-label="技能翻页">
+            <a href="../../skills/game-feel/index.html" class="pager-link"><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span><small>上一张</small>03 手感与反馈</span></a>
+            <span class="pager-count"><strong>04</strong> / 07</span>
+            <a href="../../skills/act-combat-design/index.html" class="pager-link pager-link--right"><span><small>下一张</small>05 战斗与节奏</span><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <figure class="skill-hero__art reveal">
+          <button class="art-frame" type="button" data-zoom data-zoom-src="../../assets/art/level-design-hero.svg" data-zoom-alt="青蓝色夜空下漂浮着一座等距白盒关卡，平台、台阶、高塔与门由几何体搭成；一条发光的金色关键路径以三段跳跃弧线从起点旗帜通向终点光门，可选支路通向宝石，左下是角色度量尺，左上悬浮着教学、练习、变化、考核的节奏曲线。" data-zoom-caption="原创主视觉 · 关卡与空间设计" aria-label="放大查看关卡与空间设计主视觉">
+            <img src="../../assets/art/level-design-hero.svg" alt="青蓝色夜空下漂浮着一座等距白盒关卡，平台、台阶、高塔与门由几何体搭成；一条发光的金色关键路径以三段跳跃弧线从起点旗帜通向终点光门，可选支路通向宝石，左下是角色度量尺，左上悬浮着教学、练习、变化、考核的节奏曲线。" width="1600" height="1000" fetchpriority="high" decoding="async">
+            <span class="art-frame__tag"><span class="art-frame__dot"></span>原创主视觉 · 图 04 / 07</span>
+            <span class="art-frame__zoom"><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M21 15v6h-6"/></svg> 点击放大</span>
+          </button>
+          <figcaption>青蓝色夜空下漂浮着一座等距白盒关卡，平台、台阶、高塔与门由几何体搭成；一条发光的金色关键路径以三段跳跃弧线从起点旗帜通向终点光门，可选支路通向宝石，左下是角色度量尺，左上悬浮着教学、练习、变化、考核的节奏曲线。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skill-plate" id="plate" aria-labelledby="plate-title">
+    <div class="wrap">
+      <div class="section-head section-head--row reveal">
+        <div>
+          <p class="kicker">CORE PLATE <span class="sep">/</span> 核心图解</p>
+          <h2 id="plate-title" class="display">白盒先回答：到得了、走得顺、有起伏</h2>
+        </div>
+        <p class="section-aside">原创矢量图解 · 点击图片放大<br><span>对应旧版 Atlas：镜头与空间 / 学习与引导 / 评估与验证</span></p>
+      </div>
+      <figure class="plate-figure reveal">
+        <button class="art-frame art-frame--plate" type="button" data-zoom data-zoom-src="../../assets/art/level-design-plate.svg" data-zoom-alt="左侧是等距白盒关卡：起点旗帜、三段金色关键路径跳跃、终点光门与通往奖励宝石的可选支路，标出 0.7 倍安全跳距与 0.95 倍极限跳。右侧三张卡分别展示教、练、变、考的节奏曲线，入口到终点并验证无软锁的关键路径图，以及用角色实测数据推导跳高的度量尺。" data-zoom-caption="图 04 · 度量、路径与节奏 / 原创图解 · 白盒先回答：到得了、走得顺、有起伏" aria-label="放大查看核心图解：白盒先回答：到得了、走得顺、有起伏">
+          <img src="../../assets/art/level-design-plate.svg" alt="左侧是等距白盒关卡：起点旗帜、三段金色关键路径跳跃、终点光门与通往奖励宝石的可选支路，标出 0.7 倍安全跳距与 0.95 倍极限跳。右侧三张卡分别展示教、练、变、考的节奏曲线，入口到终点并验证无软锁的关键路径图，以及用角色实测数据推导跳高的度量尺。" width="1600" height="1000" loading="lazy" decoding="async">
+        </button>
+        <figcaption class="plate-caption"><span>图 04 · 度量、路径与节奏 / 原创图解</span><span>点击图片放大 · 手写 SVG 可无损缩放</span></figcaption>
+      </figure>
+      <div class="note-grid">
+    <article class="note reveal" style="--delay:0ms">
+      <span class="note__num">01</span>
+      <h3>度量先于几何</h3>
+      <p>用角色控制器同一套参数算出最大跳高、跳距与舒适距离；必经跳跃只用 70% 舒适值，把 95% 的极限跳留给可选奖励。</p>
+    </article>
+    <article class="note reveal" style="--delay:60ms">
+      <span class="note__num">02</span>
+      <h3>关键路径与门</h3>
+      <p>先画起点到终点的关键路径；用钥匙、能力与单向落差控制顺序，并验证没有「钥匙在门后」的软锁。</p>
+    </article>
+    <article class="note reveal" style="--delay:120ms">
+      <span class="note__num">03</span>
+      <h3>节奏要起伏</h3>
+      <p>紧张与休息交替成锯齿曲线：教 → 练 → 变 → 考，别一路高压，也别把所有战斗堆在一起。</p>
+    </article>
+    <article class="note reveal" style="--delay:180ms">
+      <span class="note__num">04</span>
+      <h3>白盒验证再上美术</h3>
+      <p>先用无贴图几何体验证动线、视线与可达性；改布局最便宜的时候，不要急着做贴图与灯光。</p>
+    </article></div>
+    </div>
+  </section>
+
+  <section class="section skill-steps" id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">HOW TO USE <span class="sep">/</span> 三步上手</p>
+        <h2 id="steps-title" class="display">把这张图，<span class="muted">变成手上的动作。</span></h2>
+      </div>
+      <div class="step-grid">
+    <article class="step-card reveal" style="--delay:0ms">
+      <div class="step-card__head"><span class="step-card__num">01</span><svg class="icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></div>
+      <h3>量出角色，再量关卡</h3>
+      <p>把最大跳高、跳距、奔跑速度、相机范围写在关卡数据旁边；用「舒适距离 = 最大跳距 × 0.7」放必经路径，把 95% 的极限跳留给可选奖励。</p>
+    </article>
+    <article class="step-card reveal" style="--delay:70ms">
+      <div class="step-card__head"><span class="step-card__num">02</span><svg class="icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></div>
+      <h3>画路径，也画节奏</h3>
+      <p>标出起点、终点、关键路径与可选支路；用 teach / combat / rest / climax 给每个房间标 0–1 的强度，检查曲线是否锯齿上升。</p>
+    </article>
+    <article class="step-card reveal" style="--delay:140ms">
+      <div class="step-card__head"><span class="step-card__num">03</span><svg class="icon " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></div>
+      <h3>白盒试玩再打磨</h3>
+      <p>用基础几何体搭完整个关卡，检查迷路、卡死、软锁与不公平死亡；只修白盒，直到陌生玩家无提示也能走通，再进入美术与灯光。</p>
+    </article></div>
+    </div>
+  </section>
+
+  <section class="section skill-checklist" id="checklist" aria-labelledby="checklist-title">
+    <div class="wrap">
+      <div class="checklist-panel reveal">
+        <div class="checklist-panel__head">
+          <div>
+            <p class="kicker">CHECKLIST <span class="sep">/</span> 验收清单</p>
+            <h2 id="checklist-title" class="display">带走这张清单。</h2>
+            <p class="lead">勾选进度只保存在当前浏览器。可以复制为 Markdown，贴进设计稿或评审单。</p>
+          </div>
+          <div class="checklist-progress" aria-live="polite">
+            <div class="checklist-progress__top"><span>完成度</span><strong id="checklist-count">0 / 6</strong></div>
+            <div class="checklist-bar" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="checklist-bar"><span></span></div>
+            <p class="checklist-done" id="checklist-done" hidden>全部核对完毕，这张清单可以带走了。</p>
+          </div>
+        </div>
+        <div class="checklist-panel__body">
+          <ul class="check-list" id="check-list" data-checklist="level-design" data-count="6">
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="0">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">所有必经跳跃、平台与走廊，都在角色实测度量的舒适范围内。</span>
+      </label>
+    </li>
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="1">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">关键路径上的钥匙、能力与门顺序可达，跑过可达性检查，没有软锁。</span>
+      </label>
+    </li>
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="2">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">节奏曲线有张有弛：高压段落前后都有休息或预告，不是一条直线。</span>
+      </label>
+    </li>
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="3">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">每个新机制都先在安全环境引入、给练习，再在压力下考核。</span>
+      </label>
+    </li>
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="4">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">用灯光、引导线与地标指路，而不是只靠空气墙。</span>
+      </label>
+    </li>
+    <li class="check-item">
+      <label>
+        <input type="checkbox" data-check="5">
+        <span class="check-box" aria-hidden="true"><svg class="icon " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span>
+        <span class="check-text">在贴美术之前，白盒已经能让陌生玩家无提示走到终点。</span>
+      </label>
+    </li></ul>
+          <div class="checklist-actions">
+            <button class="btn btn--primary" type="button" id="checklist-copy"><svg class="icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>复制清单</span></button>
+            <button class="btn btn--ghost" type="button" id="checklist-reset"><svg class="icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><span>重置勾选</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section skill-refs" id="refs" aria-labelledby="refs-title">
+    <div class="wrap">
+      <div class="section-head section-head--row reveal">
+        <div>
+          <p class="kicker">KEEP EXPLORING <span class="sep">/</span> 继续看</p>
+          <h2 id="refs-title" class="display">三份延伸参考，<span class="muted">指回原处。</span></h2>
+        </div>
+        <p class="section-aside">外部封面来自原站截图、视频缩略图或导读封面，仅作评论与导读引用；版权归原作者，点击卡片前往原始出处。</p>
+      </div>
+      <div class="ref-grid"><a class="ref-card reveal" href="https://leveldesignbook.com/" target="_blank" rel="noopener noreferrer" style="--delay:0ms">
+      <figure class="ref-card__media">
+        <img src="../../assets/img/refs/ldb.jpg" alt="The Level Design Book 的参考封面" width="800" height="500" loading="lazy" decoding="async">
+        <span class="ref-card__tag">手册</span>
+        <span class="ref-card__open" aria-hidden="true"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </figure>
+      <div class="ref-card__body">
+        <p class="ref-card__source">leveldesignbook.com</p>
+        <h3 class="ref-card__title">The Level Design Book</h3>
+        <p class="ref-card__why">免费的开源关卡设计手册：白盒、布局、节奏、战斗与灯光，全流程可查。</p>
+        <span class="ref-card__cta"><span>前往原站</span><svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2"/></svg><span class="ref-card__host">leveldesignbook.com</span></span>
+      </div>
+    </a><a class="ref-card reveal" href="https://www.youtube.com/watch?v=dBmIkEvEBtA" target="_blank" rel="noopener noreferrer" style="--delay:70ms">
+      <figure class="ref-card__media">
+        <img src="../../assets/img/refs/mario.jpg" alt="Super Mario 3D World's 4 Step Level Design 的参考封面" width="800" height="500" loading="lazy" decoding="async">
+        <span class="ref-card__tag">视频</span>
+        <span class="ref-card__open" aria-hidden="true"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </figure>
+      <div class="ref-card__body">
+        <p class="ref-card__source">Game Maker's Toolkit</p>
+        <h3 class="ref-card__title">Super Mario 3D World's 4 Step Level Design</h3>
+        <p class="ref-card__why">起承转合四步法：一个机制如何被引入、发展、转折、考核。</p>
+        <span class="ref-card__cta"><span>前往原站</span><svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2"/></svg><span class="ref-card__host">youtube.com</span></span>
+      </div>
+    </a><a class="ref-card reveal" href="https://www.youtube.com/watch?v=7ITtPPE-pXE" target="_blank" rel="noopener noreferrer" style="--delay:140ms">
+      <figure class="ref-card__media">
+        <img src="../../assets/img/refs/hollow.jpg" alt="The World Design of Hollow Knight · Boss Keys 的参考封面" width="800" height="500" loading="lazy" decoding="async">
+        <span class="ref-card__tag">视频</span>
+        <span class="ref-card__open" aria-hidden="true"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </figure>
+      <div class="ref-card__body">
+        <p class="ref-card__source">Game Maker's Toolkit</p>
+        <h3 class="ref-card__title">The World Design of Hollow Knight · Boss Keys</h3>
+        <p class="ref-card__why">把整张地图当作互联系统，看区域、捷径与能力门如何组织探索。</p>
+        <span class="ref-card__cta"><span>前往原站</span><svg class="icon " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.2 1.2"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.2-1.2"/></svg><span class="ref-card__host">youtube.com</span></span>
+      </div>
+    </a></div>
+    </div>
+  </section>
+
+  <section class="section skill-next" aria-labelledby="next-title">
+    <div class="wrap">
+      <a class="next-banner reveal" href="../../skills/act-combat-design/index.html" style="--next-skill:#ff7a59;--next-soft:rgba(255,122,89,.13)">
+        <div class="next-banner__copy">
+          <p class="kicker">NEXT PLATE <span class="sep">/</span> 下一张图</p>
+          <h2 id="next-title">05 · ACT 战斗设计</h2>
+          <p>让每一招都看得懂、接得住、记得住。</p>
+          <span class="next-banner__cta"><span>继续看 战斗与节奏</span><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <figure class="next-banner__art"><img src="../../assets/art/act-combat-design-hero.svg" alt="左侧蓝白武士挥出光刃，右侧紫金恶鬼面具的 Boss 以巨刃迎击，撞击点迸发金白星芒与紫色冲击波；上方悬浮红、黄、蓝、紫四枚预警徽章，下方是带 P1、P2、P3 节点的战斗节奏波形。" width="1600" height="1000" loading="lazy" decoding="async"></figure>
+      </a>
+      <div class="skill-next__foot"><a href="../../index.html#skills"><svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> 回到七种手艺</a><a href="../../about/index.html">图源与方法 <svg class="icon " width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+</main>
+  
+<footer class="site-footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <a class="brand brand--footer" href="../../index.html" aria-label="Game Interaction Atlas 首页">
+        <svg class="logo-mark" width="40" height="40" viewBox="0 0 36 36" aria-hidden="true">
+    <rect width="36" height="36" rx="10" fill="#2338c9"/>
+    <rect x="0.6" y="0.6" width="34.8" height="34.8" rx="9.4" fill="none" stroke="#8fb7ff" stroke-opacity=".5" stroke-width="1.2"/>
+    <circle cx="18" cy="42" r="25" fill="none" stroke="#8fd8ff" stroke-width="1.5" stroke-dasharray="1.5 4.2"/>
+    <path d="M4.5 24.5c4.5-3.6 9-5.4 13.5-5.4s9 1.8 13.5 5.4" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M18 7.2l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7L18 7.2Z" fill="#fff"/>
+  </svg>
+        <span class="brand__text"><span class="brand__name">GAME INTERACTION ATLAS</span><span class="brand__sub">游戏交互 · 技能图鉴</span></span>
+      </a>
+      <p class="footer__tagline">一屏一门手艺，一页一张图。</p>
+      <p class="footer__note">依据旧版 Game Interaction Atlas 与 7 个游戏设计 skill 重新编排。原创图解 + 精选参考，每页只讲一个重点。</p>
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col footer__col--skills">
+        <h2>七种手艺</h2>
+        <ul><li><a href="../../skills/game-designer/index.html"><span class="footer__num">01</span>游戏系统设计</a></li><li><a href="../../skills/game-ui-ux/index.html"><span class="footer__num">02</span>游戏界面与 UX</a></li><li><a href="../../skills/game-feel/index.html"><span class="footer__num">03</span>游戏手感与反馈</a></li><li><a href="../../skills/level-design/index.html"><span class="footer__num">04</span>关卡与空间设计</a></li><li><a href="../../skills/act-combat-design/index.html"><span class="footer__num">05</span>ACT 战斗设计</a></li><li><a href="../../skills/dialogue-systems/index.html"><span class="footer__num">06</span>对话与分支叙事</a></li><li><a href="../../skills/prototype-fast/index.html"><span class="footer__num">07</span>快速原型与验证</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h2>图鉴</h2>
+        <ul>
+          <li><a href="../../index.html">首页</a></li>
+          <li><a href="../../index.html#skills">全部手艺</a></li>
+          <li><a href="../../about/index.html">图源与方法</a></li>
+          <li><a href="../../legacy/index.html">旧版知识库 <svg class="icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer">GitHub 源码 <svg class="icon " width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 Game Interaction Atlas · 游戏交互 · 技能图鉴</span>
+    <span>Roboto Variable &amp; 系统中文字体 · 无第三方脚本与追踪</span>
+    <span>更新于 2026-12-27</span>
+  </div>
+  <div class="footer__wordmark" aria-hidden="true">
+    <svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMid meet">
+      <text class="footer__wordmark-text" x="600" y="158" text-anchor="middle">GIA · ATLAS</text>
+      <circle class="footer__wordmark-dot" cx="1168" cy="58" r="9"/>
+    </svg>
+  </div>
+</footer>
+  
+<div class="scroll-ruler" id="scroll-ruler" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span><span style="--i:12"></span><span style="--i:13"></span><span style="--i:14"></span></div>
+<div class="read-progress" id="read-progress" aria-hidden="true"><span></span></div>
+<button class="to-top" id="to-top" type="button" aria-label="回到顶部" title="回到顶部"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<button class="fab-search" type="button" data-search-open aria-label="打开搜索" title="搜索 ⌘K"><svg class="icon " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+  <div class="search-dialog__head">
+    <svg class="icon " width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <label class="sr-only" id="search-title" for="search-input">搜索图鉴</label>
+    <input id="search-input" type="search" placeholder="搜索技能、图解或参考：顿帧、焦点、白盒…" autocomplete="off" spellcheck="false">
+    <button class="search-dialog__close" type="button" data-search-close aria-label="关闭搜索"><svg class="icon " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-dialog__body">
+    <p class="search-dialog__meta" id="search-meta" role="status"></p>
+    <ul class="search-results" id="search-results"></ul>
+    <p class="search-dialog__empty" id="search-empty" hidden>没有找到匹配内容。试试「反馈」「焦点」「白盒」「原型」。</p>
+  </div>
+  <div class="search-dialog__foot"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></div>
+</dialog>
+<dialog class="lightbox" id="lightbox" aria-label="图片放大查看">
+  <button class="lightbox__close" type="button" data-lightbox-close aria-label="关闭放大图"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <figure class="lightbox__figure"><img id="lightbox-img" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

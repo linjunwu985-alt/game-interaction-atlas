@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linjunwu985-alt.github.io/game-interaction-atlas/sitemap.xml

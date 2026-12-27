@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Game Interaction Atlas 视觉图鉴：30 张精选高清图片，按输入、界面、空间、反馈、节奏、方法与现场整理。每张图只讲一件游戏交互的小事。">
+  <meta name="theme-color" content="#090a0e">
+  <meta property="og:title" content="视觉图鉴 · Game Interaction Atlas">
+  <meta property="og:description" content="30 张精选图片，一张图一件事。">
+  <title>视觉图鉴 · Game Interaction Atlas</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script defer src="assets/data.js"></script>
+  <script defer src="assets/gallery-data.js"></script>
+  <script defer src="assets/gallery.js"></script>
+</head>
+<body data-page="gallery">
+  <a class="skip" href="#main">跳到正文</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M19 12l-7 7-7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header is-solid" data-header>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="Game Interaction Atlas 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-word"><span class="brand-long">Game Interaction Atlas</span><span class="brand-short">Atlas</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="gallery.html" aria-current="page">图鉴</a>
+        <a href="atlas.html">知识库</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <a class="nav-ext" href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer" aria-label="GitHub 源码"><span>GitHub</span><svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main" class="subpage gallery-main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-row">
+          <div>
+            <p class="eyebrow">Visual Atlas · 视觉图鉴</p>
+            <h1>三十张图，<br><span class="hl-grad">看懂游戏交互。</span></h1>
+          </div>
+          <div class="page-hero-aside">
+            <span class="pill">30 张精选</span>
+            <span class="pill">7 个主题</span>
+            <span class="pill">高清本地图片</span>
+          </div>
+        </div>
+        <p class="lead" style="margin-top:18px">用真实摄影记录设备、空间与现场。每一张图只讲一件事：一个判断、一种状态，或一次被忽略的细节。</p>
+      </div>
+    </section>
+
+    <div class="seg-wrap">
+      <div class="container seg-row">
+        <div class="seg" role="group" aria-label="按主题筛选" id="gallery-filters"></div>
+        <span class="seg-count" id="gallery-count" role="status">30 张图片</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="gallery-masonry" id="gallery-grid"></div>
+      <div class="gallery-end">
+        <p>图片为氛围与概念示意，不是官方游戏截图。摄影来源与许可见 <a class="inline-link" href="about.html#credits">图片与许可</a>。</p>
+        <a class="text-link" href="atlas.html">去知识库看对应的判断 <svg class="icon" aria-hidden="true"><use href="#i-ne"/></svg></a>
+      </div>
+    </div>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+      <div class="lb-shell">
+        <button class="dialog-close" type="button" data-lb-close aria-label="关闭大图"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div class="lb-layout">
+          <div class="lb-media"><img id="lb-image" src="" alt=""></div>
+          <div class="lb-info">
+            <span class="pill pill-accent" id="lb-cat"></span>
+            <h2 id="lb-title"></h2>
+            <p id="lb-caption"></p>
+            <div class="lb-related" id="lb-related"></div>
+            <p class="lb-credit" id="lb-credit"></p>
+            <div class="lb-nav">
+              <button class="lb-nav-btn" type="button" data-lb-prev aria-label="上一张"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+              <span class="lb-counter" id="lb-counter"></span>
+              <button class="lb-nav-btn" type="button" data-lb-next aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Game Interaction Atlas 首页">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-word">Game Interaction Atlas</span>
+          </a>
+          <p>用一屏一件事的方式，从玩家意图到系统回执，看懂游戏交互设计。</p>
+          <span class="footer-copy">© 2026 Game Interaction Atlas · 游戏交互设计知识库</span>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>浏览</h2>
+            <ul>
+              <li><a href="index.html">首页</a></li>
+              <li><a href="gallery.html">视觉图鉴</a></li>
+              <li><a href="atlas.html">知识库</a></li>
+              <li><a href="about.html">关于本站</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>知识</h2>
+            <ul>
+              <li><a href="atlas.html#layers">十个知识层</a></li>
+              <li><a href="atlas.html#patterns">设计模式</a></li>
+              <li><a href="atlas.html#cases">团队案例</a></li>
+              <li><a href="atlas.html#sources">原始资料</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>项目</h2>
+            <ul>
+              <li><a href="https://github.com/linjunwu985-alt/game-interaction-atlas" target="_blank" rel="noopener noreferrer">GitHub 源码 ↗</a></li>
+              <li><a href="https://github.com/linjunwu985-alt/game-interaction-atlas/blob/main/QA.md" target="_blank" rel="noopener noreferrer">调研与验收 ↗</a></li>
+              <li><a href="about.html#credits">图片与许可</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>图片来自 <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> 与 <a href="https://commons.wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>，为氛围与概念示意，不是官方游戏截图。</span>
+        <span>图片与许可详见 <a href="about.html#credits">关于页</a>。</span>
+      </div>
+      <div class="footer-wordmark" aria-hidden="true">ATLAS<span>.</span></div>
+    </div>
+  </footer>
+</body>
+</html>
